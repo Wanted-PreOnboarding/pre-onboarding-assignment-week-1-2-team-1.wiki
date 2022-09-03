@@ -1,1 +1,4 @@
-Welcome to the wanted-pre-onboarding-fe-6-1-2 wiki!
+## 사용한 기술 스택
+
+(임시)
+- Emotion : `keyframe`이 있어서 모바일에 대응하기 쉬울 것 같다는 이유로 선정하였습니다.
